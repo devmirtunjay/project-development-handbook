@@ -2191,31 +2191,3 @@ Use these principles when designing and operating production systems:
 13. Review operational performance regularly.
 14. Use incidents as opportunities to improve systems.
 
----
-
-## Chapter 11 Completion Checklist
-
-Before considering this chapter complete, verify that it covers:
-
-- [ ] Observability fundamentals
-- [ ] Monitoring and the three pillars
-- [ ] Structured application logging
-- [ ] Metrics and distributed tracing
-- [ ] Health checks and APM
-- [ ] Error tracking and alerting
-- [ ] SLI, SLO, SLA, and error budgets
-- [ ] Database and infrastructure monitoring
-- [ ] Uptime monitoring and centralized logging
-- [ ] Dashboards and incident management
-- [ ] Application maintenance
-- [ ] Backup and disaster recovery
-- [ ] Capacity planning
-- [ ] Dependency and runtime maintenance
-- [ ] Technical debt and performance maintenance
-- [ ] Runbooks and automation
-- [ ] Log rotation and retention
-- [ ] Maintenance windows
-- [ ] Observability cost and data privacy
-- [ ] Maintenance ownership
-
-
